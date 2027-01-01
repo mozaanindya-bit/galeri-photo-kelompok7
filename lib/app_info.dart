@@ -1,5 +1,2 @@
-class AppInfo {
-  static const String appName = 'Galeri Foto';
-  static const String teamName = 'Kelompok <Nomor>';
-  static const String version = '1.0.0';
-}
+//Judul aplikasi. File ini juga dipakai untuk latihan merge conflict di Minggu 2.
+const String appTitle = 'Galeri Foto Moza';
